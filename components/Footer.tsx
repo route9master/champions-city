@@ -1,4 +1,3 @@
-import Wordmark from './Wordmark';
 import { TEL, TEL_HREF } from '@/lib/contact';
 
 export default function Footer() {
@@ -6,7 +5,8 @@ export default function Footer() {
     <footer className="bg-maroon-deep pb-24 pt-14 text-white/60 md:pb-14">
       <div className="wrap">
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-          <Wordmark className="text-champagne" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo-champagne.png" alt="ALL NEW CHAMPIONS CITY" width={738} height={192} loading="lazy" className="h-12 md:h-14 w-auto self-start" />
           <div className="md:text-right">
             <p className="text-[14px]">대표번호</p>
             <a href={TEL_HREF} data-where="footer" className="text-[26px] font-bold tracking-[-0.03em] text-white tabular-nums">

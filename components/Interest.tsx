@@ -10,6 +10,13 @@ export default function Interest() {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [type, setType] = useState('');
+  const [vDate, setVDate] = useState('');
+  const [vTime, setVTime] = useState('');
+  const [today, setToday] = useState('');
+  useEffect(() => {
+    const d = new Date();
+    setToday(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`);
+  }, []);
   const [agree, setAgree] = useState(false);
   const [showPolicy, setShowPolicy] = useState(false);
   const [err, setErr] = useState('');
@@ -34,8 +41,12 @@ export default function Interest() {
     if (name.trim().length < 2) return setErr('성함을 입력해 주세요.');
     if (!/^01[016789]-?\d{3,4}-?\d{4}$/.test(phone)) return setErr('휴대폰 번호를 정확히 입력해 주세요.');
     if (!type) return setErr('관심타입을 선택해 주세요.');
+    if (!vDate) return setErr('방문 희망일을 선택해 주세요.');
     if (!agree) return setErr('개인정보 수집 및 이용에 동의해 주세요.');
-    const body = `[${SITE_NAME} 관심고객 등록]\n성함: ${name.trim()}\n연락처: ${phone}\n관심타입: ${type}`;
+    const [yy, mm, dd] = vDate.split('-');
+    const wd = '일월화수목금토'[new Date(Number(yy), Number(mm) - 1, Number(dd)).getDay()];
+    const visit = `${yy}.${mm}.${dd}(${wd}) ${vTime || '시간 미정'}`;
+    const body = `[${SITE_NAME} 관심고객 등록]\n성함: ${name.trim()}\n연락처: ${phone}\n관심타입: ${type}\n방문희망: ${visit}`;
     track('form', { type });
     if (!isMobile()) {
       setDesktopMsg(true);
@@ -56,7 +67,7 @@ export default function Interest() {
             관심고객 등록
           </h2>
           <p className="mt-6 max-w-[440px] text-[16px] leading-[1.8] text-white/70">
-            성함과 연락처를 남겨주시면 챔피언스시티 1차 상담과 방문 안내를 도와드립니다.
+            성함과 연락처, 방문 희망일시를 남겨주시면 챔피언스시티 1차 상담과 방문 안내를 도와드립니다.
           </p>
           <div className="mt-12 border-t border-white/15 pt-8">
             <p className="text-[14px] text-white/60">대표번호</p>
@@ -110,6 +121,28 @@ export default function Interest() {
               <option value="미정">아직 정하지 않음</option>
             </select>
           </label>
+          <div className="grid grid-cols-2 gap-3">
+            <label className="block">
+              <span className="mb-2 block text-[14px] text-white/70">방문 희망일</span>
+              <input
+                type="date"
+                className={`${field} [color-scheme:dark]`}
+                value={vDate}
+                min={today || undefined}
+                onChange={(e) => setVDate(e.target.value)}
+              />
+            </label>
+            <label className="block">
+              <span className="mb-2 block text-[14px] text-white/70">방문 희망 시간</span>
+              <input
+                type="time"
+                className={`${field} [color-scheme:dark]`}
+                value={vTime}
+                step={600}
+                onChange={(e) => setVTime(e.target.value)}
+              />
+            </label>
+          </div>
 
           <div className="mt-2 border-t border-white/15 pt-5">
             <div className="flex items-center justify-between gap-4">
@@ -123,7 +156,7 @@ export default function Interest() {
             </div>
             {showPolicy && (
               <div className="mt-4 bg-maroon-deep p-4 text-[14px] leading-[1.8] text-white/65">
-                수집 항목: 성함, 연락처, 관심타입 · 이용 목적: 분양 상담 및 방문 안내 · 보유 기간: 상담 목적 달성 후 지체 없이 파기(최대 1년)
+                수집 항목: 성함, 연락처, 관심타입, 방문 희망일시 · 이용 목적: 분양 상담 및 방문 안내 · 보유 기간: 상담 목적 달성 후 지체 없이 파기(최대 1년)
                 <br />
                 입력하신 정보는 고객님의 휴대폰 문자 앱을 통해 상담 번호로 전송됩니다. 동의를 거부할 수 있으며, 거부 시 등록이 제한됩니다.{' '}
                 <a href="/privacy/" className="underline underline-offset-2">

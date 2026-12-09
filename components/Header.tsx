@@ -1,6 +1,5 @@
 'use client';
 import { useEffect, useState } from 'react';
-import Wordmark from './Wordmark';
 import { TEL, TEL_HREF } from '@/lib/contact';
 
 const NAV = [
@@ -30,8 +29,9 @@ export default function Header() {
         className={`fixed inset-x-0 top-0 z-50 bg-maroon transition-colors duration-300 ${solid ? 'border-b border-white/10' : 'border-b border-transparent'}`}
       >
         <div className="mx-auto flex h-16 md:h-[72px] max-w-[1440px] items-center justify-between px-5 md:px-10">
-          <a href="#top" className="text-champagne" aria-label="챔피언스시티 1차 처음으로">
-            <Wordmark size="sm" />
+          <a href="#top" aria-label="챔피언스시티 1차 처음으로" className="shrink-0">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/logo-champagne.png" alt="ALL NEW CHAMPIONS CITY" width={738} height={192} className="h-9 md:h-10 w-auto" />
           </a>
           <nav className="hidden lg:flex items-center gap-9 text-[15px] font-medium text-white/85" aria-label="주요 메뉴">
             {NAV.map(([l, h]) => (
