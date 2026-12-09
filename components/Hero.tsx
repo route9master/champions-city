@@ -45,7 +45,7 @@ export default function Hero() {
           <a href="#interest" className="btn bg-vermilion text-white hover:bg-[#b33412]">
             관심고객 등록
           </a>
-          <a href={TEL_HREF} className="btn border border-champagne/60 text-champagne tabular-nums hover:bg-champagne hover:text-maroon">
+          <a href={TEL_HREF} className="btn bg-white/[0.08] font-num text-[20px] font-extrabold tracking-[-0.02em] text-white tabular-nums hover:bg-white/[0.14]">
             {TEL}
           </a>
         </div>

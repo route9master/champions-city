@@ -43,9 +43,10 @@ export default function Header() {
           <div className="flex items-center gap-2">
             <a
               href={TEL_HREF}
-              className="hidden md:inline-flex h-10 items-center gap-2 border border-champagne/60 px-4 text-[15px] font-semibold text-champagne tabular-nums hover:bg-champagne hover:text-maroon transition-colors"
+              className="hidden md:inline-flex h-10 items-center gap-2.5 pr-3 text-white hover:text-champagne transition-colors"
             >
-              대표번호 {TEL}
+              <span className="text-[14px] font-bold text-champagne">대표번호</span>
+              <span className="font-num text-[23px] font-extrabold tracking-[-0.02em] tabular-nums">{TEL}</span>
             </a>
             <a href="#interest" className="hidden md:inline-flex h-10 items-center bg-vermilion px-4 text-[15px] font-semibold text-white hover:bg-[#b33412] transition-colors">
               관심고객 등록
@@ -81,8 +82,9 @@ export default function Header() {
           <a href="#interest" onClick={() => setOpen(false)} className="btn mt-8 w-full bg-vermilion text-white">
             관심고객 등록
           </a>
-          <a href={TEL_HREF} className="btn mt-3 w-full border border-champagne/60 text-champagne tabular-nums">
-            대표번호 {TEL}
+          <a href={TEL_HREF} className="mt-6 flex items-baseline justify-center gap-2.5 text-white">
+            <span className="text-[15px] font-bold text-champagne">대표번호</span>
+            <span className="font-num text-[28px] font-extrabold tracking-[-0.02em] tabular-nums">{TEL}</span>
           </a>
         </nav>
       </div>

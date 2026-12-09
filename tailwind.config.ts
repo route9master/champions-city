@@ -17,6 +17,7 @@ const config: Config = {
       },
       fontFamily: {
         sans: ['NanumSquareRound', '"Pretendard Variable"', 'Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'sans-serif'],
+        num: ['"Pretendard Variable"', 'Pretendard', '-apple-system', 'system-ui', 'sans-serif'],
         serif: ['"Libre Caslon Display"', '"Cormorant Garamond"', 'Georgia', 'serif'],
       },
       letterSpacing: { tightest: '-0.04em' },

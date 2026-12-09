@@ -9,7 +9,7 @@ export default function Footer() {
           <img src="/logo-champagne.png" alt="ALL NEW CHAMPIONS CITY" width={738} height={192} loading="lazy" className="h-12 md:h-14 w-auto self-start" />
           <div className="md:text-right">
             <p className="text-[14px]">대표번호</p>
-            <a href={TEL_HREF} data-where="footer" className="text-[26px] font-bold tracking-[-0.03em] text-white tabular-nums">
+            <a href={TEL_HREF} data-where="footer" className="font-num text-[30px] font-extrabold tracking-[-0.02em] text-white tabular-nums">
               {TEL}
             </a>
           </div>

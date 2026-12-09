@@ -71,7 +71,7 @@ export default function Interest() {
           </p>
           <div className="mt-12 border-t border-white/15 pt-8">
             <p className="text-[14px] text-white/60">대표번호</p>
-            <a href={TEL_HREF} data-where="interest" className="mt-1 block text-[40px] md:text-[48px] font-bold tracking-[-0.025em] text-champagne tabular-nums">
+            <a href={TEL_HREF} data-where="interest" className="mt-1 block font-num text-[42px] md:text-[52px] font-extrabold tracking-[-0.02em] text-white tabular-nums">
               {TEL}
             </a>
             <a
