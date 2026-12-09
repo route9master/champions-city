@@ -4,7 +4,7 @@ import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 import '@fontsource/libre-caslon-display/400.css';
 import './globals.css';
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://champions-city.vercel.app';
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://champions-city-ochre.vercel.app';
 const GTAG_ID = process.env.NEXT_PUBLIC_GTAG_ID;
 
 export const metadata: Metadata = {

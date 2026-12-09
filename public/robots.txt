@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://champions-city.vercel.app/sitemap.xml
+Sitemap: https://champions-city-ochre.vercel.app/sitemap.xml

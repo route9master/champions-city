@@ -18,7 +18,7 @@ npm run dev   # http://localhost:3000
 Vercel 환경변수에 넣으면 동작합니다. 비워두면 아무 것도 실행되지 않습니다.
 - `NEXT_PUBLIC_GTAG_ID` — 예: AW-XXXXXXXXX (구글 태그)
 - `NEXT_PUBLIC_ADS_CONV_CALL` / `NEXT_PUBLIC_ADS_CONV_SMS` / `NEXT_PUBLIC_ADS_CONV_FORM` — 전환 send_to 값 (AW-XXX/라벨)
-- `NEXT_PUBLIC_SITE_URL` — 커스텀 도메인 연결 시 (기본 https://champions-city.vercel.app)
+- `NEXT_PUBLIC_SITE_URL` — 커스텀 도메인 연결 시 (기본 https://champions-city-ochre.vercel.app)
   - 도메인이 바뀌면 `public/robots.txt`, `public/sitemap.xml` 주소도 같이 수정
 
 이벤트: 전화 클릭 `cc_call`, 문자 클릭 `cc_sms`, 관심고객 폼 제출 `cc_form`
