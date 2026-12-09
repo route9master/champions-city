@@ -41,9 +41,9 @@ export default function Interior() {
               role="tab"
               aria-selected={i === k}
               onClick={() => setI(k)}
-              className={`relative pb-4 text-[15px] md:text-[17px] font-bold transition-colors ${i === k ? 'text-ink' : 'text-ink-mute hover:text-ink'}`}
+              className={`relative pb-4 text-[16px] md:text-[17px] font-bold transition-colors ${i === k ? 'text-ink' : 'text-ink-mute hover:text-ink'}`}
             >
-              {id} <span className="font-serif font-normal text-[13px] tracking-[0.12em]">| {e}</span>
+              {id} <span className="font-serif font-normal text-[14px] tracking-[0.12em]">| {e}</span>
               {i === k && <span className="absolute inset-x-0 -bottom-px h-[2px] bg-vermilion" />}
             </button>
           ))}
@@ -64,8 +64,7 @@ export default function Interior() {
 
         <div className="mt-24 grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-4 rv">
-            <p className="kicker text-vermilion">Unit Premium 6</p>
-            <h3 className="mt-4 text-[24px] md:text-[30px] font-bold leading-[1.3] tracking-[-0.035em]">
+            <h3 className="text-[24px] md:text-[30px] font-bold leading-[1.3] tracking-[-0.02em]">
               주거의 편리함과 자부심을
               <br />
               높이는 특화 설계
@@ -78,9 +77,9 @@ export default function Interior() {
                 <div>
                   <h4 className="flex items-center gap-2 text-[16px] font-bold tracking-[-0.02em]">
                     {t}
-                    {tag && <span className="border border-ink/25 px-1.5 py-0.5 text-[11px] font-medium text-ink-soft">{tag}</span>}
+                    {tag && <span className="border border-ink/25 px-1.5 py-0.5 text-[13px] font-medium text-ink-soft">{tag}</span>}
                   </h4>
-                  <p className="mt-1.5 text-[14px] leading-[1.7] text-ink-soft">{d}</p>
+                  <p className="mt-1.5 text-[15px] leading-[1.7] text-ink-soft">{d}</p>
                 </div>
               </li>
             ))}

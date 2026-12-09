@@ -121,8 +121,7 @@ export default function LifeService() {
                 }}
                 className={`relative mr-7 md:mr-10 pb-4 pt-1 text-left transition-colors ${t === i ? 'text-ink' : 'text-ink-mute hover:text-ink'}`}
               >
-                <span className="block font-serif text-[12px] tracking-[0.14em]">{x.key}</span>
-                <span className="mt-1 block text-[16px] font-bold">{x.ko}</span>
+                <span className="block text-[17px] font-bold">{x.ko}</span>
                 {t === i && <span className="absolute inset-x-0 -bottom-px h-[2px] bg-vermilion" />}
               </button>
             ))}
@@ -134,7 +133,7 @@ export default function LifeService() {
             <figure className="relative bg-paper-warm">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img key={tab.imgs[img][0]} src={tab.imgs[img][0]} alt={`${tab.imgs[img][1]} 이미지컷`} className="w-full aspect-[16/10] object-cover" />
-              <figcaption className="absolute left-0 bottom-0 bg-maroon px-4 py-2 text-[13px] font-semibold text-white">{tab.imgs[img][1]}</figcaption>
+              <figcaption className="absolute left-0 bottom-0 bg-maroon px-4 py-2 text-[14px] font-semibold text-white">{tab.imgs[img][1]}</figcaption>
             </figure>
             {tab.imgs.length > 1 && (
               <div className="mt-3 grid grid-cols-4 gap-3">
@@ -154,15 +153,15 @@ export default function LifeService() {
             <p className="note mt-3">※ 상기 이미지는 소비자의 이해를 돕기 위한 CG 및 이미지컷으로 실제와 다를 수 있습니다.</p>
           </div>
           <div className="lg:col-span-5">
-            <h3 className="text-[22px] md:text-[26px] font-bold leading-[1.4] tracking-[-0.035em]">{tab.title}</h3>
+            <h3 className="text-[22px] md:text-[26px] font-bold leading-[1.4] tracking-[-0.02em]">{tab.title}</h3>
             <ul className="mt-8 border-t-2 border-ink">
               {tab.facs.map((f) => (
                 <li key={f.t} className="border-b border-paper-line py-5">
                   <p className="flex flex-wrap items-center gap-2 text-[16px] font-bold tracking-[-0.02em]">
                     {f.t}
-                    {f.tag && <span className="border border-vermilion/50 px-1.5 py-0.5 text-[11px] font-medium text-vermilion">{f.tag}</span>}
+                    {f.tag && <span className="border border-vermilion/50 px-1.5 py-0.5 text-[13px] font-medium text-vermilion">{f.tag}</span>}
                   </p>
-                  <p className="mt-2 text-[14px] leading-[1.75] text-ink-soft">{f.d}</p>
+                  <p className="mt-2 text-[15px] leading-[1.75] text-ink-soft">{f.d}</p>
                 </li>
               ))}
             </ul>

@@ -33,7 +33,7 @@ export default function Header() {
           <a href="#top" className="text-champagne" aria-label="챔피언스시티 1차 처음으로">
             <Wordmark size="sm" />
           </a>
-          <nav className="hidden lg:flex items-center gap-9 text-[14px] font-medium text-white/85" aria-label="주요 메뉴">
+          <nav className="hidden lg:flex items-center gap-9 text-[15px] font-medium text-white/85" aria-label="주요 메뉴">
             {NAV.map(([l, h]) => (
               <a key={h} href={h} className="hover:text-white transition-colors">
                 {l}
@@ -43,11 +43,11 @@ export default function Header() {
           <div className="flex items-center gap-2">
             <a
               href={TEL_HREF}
-              className="hidden md:inline-flex h-10 items-center gap-2 border border-champagne/60 px-4 text-[14px] font-semibold text-champagne tabular-nums hover:bg-champagne hover:text-maroon transition-colors"
+              className="hidden md:inline-flex h-10 items-center gap-2 border border-champagne/60 px-4 text-[15px] font-semibold text-champagne tabular-nums hover:bg-champagne hover:text-maroon transition-colors"
             >
               대표번호 {TEL}
             </a>
-            <a href="#interest" className="hidden md:inline-flex h-10 items-center bg-vermilion px-4 text-[14px] font-semibold text-white hover:bg-[#b33412] transition-colors">
+            <a href="#interest" className="hidden md:inline-flex h-10 items-center bg-vermilion px-4 text-[15px] font-semibold text-white hover:bg-[#b33412] transition-colors">
               관심고객 등록
             </a>
             <button
@@ -75,7 +75,7 @@ export default function Header() {
               className="flex items-baseline justify-between border-b border-white/10 py-5 text-[22px] font-semibold text-white"
             >
               {l}
-              <span className="font-serif text-[14px] text-champagne">{String(i + 1).padStart(2, '0')}</span>
+              <span className="font-serif text-[15px] text-champagne">{String(i + 1).padStart(2, '0')}</span>
             </a>
           ))}
           <a href="#interest" onClick={() => setOpen(false)} className="btn mt-8 w-full bg-vermilion text-white">

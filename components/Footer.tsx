@@ -8,16 +8,16 @@ export default function Footer() {
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <Wordmark className="text-champagne" />
           <div className="md:text-right">
-            <p className="text-[12px]">대표번호</p>
+            <p className="text-[14px]">대표번호</p>
             <a href={TEL_HREF} data-where="footer" className="text-[26px] font-bold tracking-[-0.03em] text-white tabular-nums">
               {TEL}
             </a>
           </div>
         </div>
-        <p className="mt-10 border-t border-white/10 pt-6 text-[11px] leading-[1.7] text-white/45">
+        <p className="mt-10 border-t border-white/10 pt-6 text-[13px] leading-[1.7] text-white/45">
           ※ 본 홈페이지에 사용된 CG 및 이미지는 소비자의 이해를 돕기 위한 것으로 실제와 다를 수 있습니다. ※ 본 홈페이지의 내용은 편집 과정상 오류가 있을 수 있으며, 최종 내용은 입주자모집공고 및 견본주택을 통해 확인하시기 바랍니다.
         </p>
-        <details className="group mt-4 text-[11px] leading-[1.7] text-white/45">
+        <details className="group mt-4 text-[13px] leading-[1.7] text-white/45">
           <summary className="inline-flex cursor-pointer list-none items-center gap-1.5 text-white/55 hover:text-white/80 [&::-webkit-details-marker]:hidden">
             사업자 정보 및 유의사항
             <span className="transition-transform group-open:rotate-180">⌄</span>
@@ -38,7 +38,7 @@ export default function Footer() {
             </p>
           </div>
         </details>
-        <p className="mt-8 text-[11px] text-white/35">© CHAMPIONS CITY 1차 분양 안내</p>
+        <p className="mt-8 text-[13px] text-white/35">© CHAMPIONS CITY 1차 분양 안내</p>
       </div>
     </footer>
   );

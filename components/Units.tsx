@@ -33,7 +33,7 @@ export default function Units() {
               </>
             }
           />
-          <p className="lg:col-span-4 lg:col-start-9 text-[15px] leading-[1.8] text-ink-soft rv rv-d1">
+          <p className="lg:col-span-4 lg:col-start-9 text-[16px] leading-[1.8] text-ink-soft rv rv-d1">
             3면 개방 설계와 교차 테라스, 순환동선형 다용도실 등 타입마다 다른 특화 설계를 확인해 보세요.
           </p>
         </div>
@@ -48,12 +48,12 @@ export default function Units() {
                 setG(i);
                 setU(0);
               }}
-              className={`h-14 md:h-16 border-l border-ink first:border-l-0 text-[13px] md:text-[17px] font-bold tracking-[-0.02em] transition-colors ${
+              className={`h-14 md:h-16 border-l border-ink first:border-l-0 text-[14px] md:text-[17px] font-bold tracking-[-0.02em] transition-colors ${
                 g === i ? 'bg-maroon text-white' : 'bg-white text-ink hover:bg-paper-warm'
               }`}
             >
               {x.key === 'PENT' ? 'PENT' : `${x.key}㎡`}
-              <span className={`hidden md:block text-[11px] font-medium ${g === i ? 'text-white/60' : 'text-ink-mute'}`}>{x.total.toLocaleString('ko-KR')}세대</span>
+              <span className={`hidden md:block text-[13px] font-medium ${g === i ? 'text-white/60' : 'text-ink-mute'}`}>{x.total.toLocaleString('ko-KR')}세대</span>
             </button>
           ))}
         </div>
@@ -64,7 +64,7 @@ export default function Units() {
               role="tab"
               aria-selected={u === i}
               onClick={() => setU(i)}
-              className={`h-10 min-w-[64px] px-4 text-[14px] font-semibold border transition-colors ${
+              className={`h-10 min-w-[64px] px-4 text-[15px] font-semibold border transition-colors ${
                 u === i ? 'border-vermilion bg-vermilion text-white' : 'border-paper-line text-ink-soft hover:border-ink'
               }`}
             >
@@ -78,16 +78,15 @@ export default function Units() {
             <button onClick={() => setLb(0)} className="group relative flex w-full items-center justify-center border border-paper-line bg-white p-4 md:p-8" aria-label={`${unit.id} 평면도 크게 보기`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img key={src} src={src} alt={`${unit.id} 타입 평면도`} className={`w-full object-contain ${isPent ? 'max-h-[620px]' : 'max-h-[520px]'}`} />
-              <span className="absolute right-3 top-3 bg-ink/80 px-3 py-1.5 text-[12px] text-white group-hover:bg-vermilion transition-colors">확대 +</span>
+              <span className="absolute right-3 top-3 bg-ink/80 px-3 py-1.5 text-[14px] text-white group-hover:bg-vermilion transition-colors">확대 +</span>
             </button>
             <p className="note mt-3">
               ※ 상기 평면도는 발코니 확장(유상옵션)이 반영된 이미지컷으로 실제와 다를 수 있으며, 상세 내용은 견본주택에서 확인하시기 바랍니다. ※ 표시 면적은 최종 실시설계 및 인허가, 소수자리 절사 등에 따라 다소 차이가 있을 수 있습니다.
             </p>
           </div>
           <div className="lg:col-span-4">
-            <p className="font-serif text-[13px] tracking-[0.16em] text-vermilion">{isPent ? 'PENTHOUSE' : 'TYPE'}</p>
-            <p className="mt-2 text-[56px] md:text-[64px] font-bold leading-none tracking-[-0.05em]">{unit.id}</p>
-            <table className="mt-8 w-full border-t-2 border-ink text-[15px] tabular-nums">
+            <p className="text-[56px] md:text-[64px] font-bold leading-none tracking-[-0.03em]">{unit.id}</p>
+            <table className="mt-8 w-full border-t-2 border-ink text-[16px] tabular-nums">
               <tbody>
                 {[
                   ['전용면적', `${fmt(unit.excl)}㎡`],

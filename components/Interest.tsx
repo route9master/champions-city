@@ -50,18 +50,17 @@ export default function Interest() {
     <section id="interest" className="bg-maroon py-24 md:py-32 text-white">
       <div className="wrap grid gap-14 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <p className="kicker text-champagne">Contact</p>
-          <h2 className="mt-4 text-[30px] md:text-[42px] font-bold leading-[1.25] tracking-[-0.04em]">
+          <h2 className="text-[30px] md:text-[42px] font-bold leading-[1.25] tracking-[-0.025em]">
             챔피언스시티 1차
             <br />
             관심고객 등록
           </h2>
-          <p className="mt-6 max-w-[440px] text-[15px] leading-[1.8] text-white/70">
+          <p className="mt-6 max-w-[440px] text-[16px] leading-[1.8] text-white/70">
             성함과 연락처를 남겨주시면 챔피언스시티 1차 상담과 방문 안내를 도와드립니다.
           </p>
           <div className="mt-12 border-t border-white/15 pt-8">
-            <p className="text-[13px] text-white/60">대표번호</p>
-            <a href={TEL_HREF} data-where="interest" className="mt-1 block text-[40px] md:text-[48px] font-bold tracking-[-0.04em] text-champagne tabular-nums">
+            <p className="text-[14px] text-white/60">대표번호</p>
+            <a href={TEL_HREF} data-where="interest" className="mt-1 block text-[40px] md:text-[48px] font-bold tracking-[-0.025em] text-champagne tabular-nums">
               {TEL}
             </a>
             <a
@@ -72,7 +71,7 @@ export default function Interest() {
                 track('sms', { where: 'interest-quick' });
                 window.location.href = smsHref(QUICK_SMS_BODY);
               }}
-              className="mt-5 inline-flex h-11 items-center border border-white/30 px-5 text-[14px] font-semibold hover:bg-white hover:text-maroon transition-colors"
+              className="mt-5 inline-flex h-11 items-center border border-white/30 px-5 text-[15px] font-semibold hover:bg-white hover:text-maroon transition-colors"
             >
               문자로 바로 상담하기
             </a>
@@ -81,11 +80,11 @@ export default function Interest() {
 
         <form onSubmit={submit} className="lg:col-span-6 lg:col-start-7 flex flex-col gap-4" noValidate>
           <label className="block">
-            <span className="mb-2 block text-[13px] text-white/70">성함</span>
+            <span className="mb-2 block text-[14px] text-white/70">성함</span>
             <input className={field} value={name} onChange={(e) => setName(e.target.value)} placeholder="홍길동" autoComplete="name" maxLength={20} />
           </label>
           <label className="block">
-            <span className="mb-2 block text-[13px] text-white/70">연락처</span>
+            <span className="mb-2 block text-[14px] text-white/70">연락처</span>
             <input
               className={`${field} tabular-nums`}
               value={phone}
@@ -96,7 +95,7 @@ export default function Interest() {
             />
           </label>
           <label className="block">
-            <span className="mb-2 block text-[13px] text-white/70">관심타입</span>
+            <span className="mb-2 block text-[14px] text-white/70">관심타입</span>
             <select className={`${field} appearance-none [&>*]:text-ink`} value={type} onChange={(e) => setType(e.target.value)}>
               <option value="">선택해 주세요</option>
               {unitGroups.map((g) => (
@@ -114,16 +113,16 @@ export default function Interest() {
 
           <div className="mt-2 border-t border-white/15 pt-5">
             <div className="flex items-center justify-between gap-4">
-              <label className="flex cursor-pointer items-center gap-3 text-[14px]">
+              <label className="flex cursor-pointer items-center gap-3 text-[15px]">
                 <input type="checkbox" checked={agree} onChange={(e) => setAgree(e.target.checked)} className="h-5 w-5 accent-vermilion" />
                 개인정보 수집 및 이용에 동의합니다 (필수)
               </label>
-              <button type="button" onClick={() => setShowPolicy((s) => !s)} className="shrink-0 text-[13px] text-white/60 underline underline-offset-4" aria-expanded={showPolicy}>
+              <button type="button" onClick={() => setShowPolicy((s) => !s)} className="shrink-0 text-[14px] text-white/60 underline underline-offset-4" aria-expanded={showPolicy}>
                 {showPolicy ? '닫기' : '내용 보기'}
               </button>
             </div>
             {showPolicy && (
-              <div className="mt-4 bg-maroon-deep p-4 text-[12px] leading-[1.8] text-white/65">
+              <div className="mt-4 bg-maroon-deep p-4 text-[14px] leading-[1.8] text-white/65">
                 수집 항목: 성함, 연락처, 관심타입 · 이용 목적: 분양 상담 및 방문 안내 · 보유 기간: 상담 목적 달성 후 지체 없이 파기(최대 1년)
                 <br />
                 입력하신 정보는 고객님의 휴대폰 문자 앱을 통해 상담 번호로 전송됩니다. 동의를 거부할 수 있으며, 거부 시 등록이 제한됩니다.{' '}
@@ -135,19 +134,19 @@ export default function Interest() {
           </div>
 
           {err && (
-            <p role="alert" className="text-[14px] font-medium text-[#FFB59E]">
+            <p role="alert" className="text-[15px] font-medium text-[#FFB59E]">
               {err}
             </p>
           )}
           {desktopMsg && (
-            <p role="status" className="bg-white/10 p-4 text-[14px] leading-[1.7]">
+            <p role="status" className="bg-white/10 p-4 text-[15px] leading-[1.7]">
               PC에서는 문자 전송이 지원되지 않습니다. 휴대폰에서 다시 등록해 주시거나 대표번호 <b className="tabular-nums">{TEL}</b>로 연락 주세요.
             </p>
           )}
           <button type="submit" className="btn mt-2 h-14 w-full bg-vermilion text-[16px] text-white hover:bg-[#b33412]">
             관심고객 등록하기
           </button>
-          <p className="text-[12px] leading-[1.6] text-white/50">버튼을 누르면 문자 앱이 열리고 입력 내용이 자동으로 작성됩니다. 전송 버튼을 눌러 등록을 완료해 주세요.</p>
+          <p className="text-[14px] leading-[1.6] text-white/50">버튼을 누르면 문자 앱이 열리고 입력 내용이 자동으로 작성됩니다. 전송 버튼을 눌러 등록을 완료해 주세요.</p>
         </form>
       </div>
     </section>

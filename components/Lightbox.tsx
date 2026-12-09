@@ -47,11 +47,11 @@ export default function Lightbox({
       className={`fixed inset-0 z-[100] flex flex-col ${light ? 'bg-white' : 'bg-[#120400]/95'}`}
       onClick={onClose}
     >
-      <div className={`flex h-14 items-center justify-between px-5 text-[13px] ${light ? 'text-ink' : 'text-white/80'}`}>
+      <div className={`flex h-14 items-center justify-between px-5 text-[14px] ${light ? 'text-ink' : 'text-white/80'}`}>
         <span className="tabular-nums">
           {String(i + 1).padStart(2, '0')} / {String(images.length).padStart(2, '0')}
         </span>
-        <button onClick={onClose} className="h-10 px-3 text-[13px] tracking-[0.18em]" aria-label="닫기">
+        <button onClick={onClose} className="h-10 px-3 text-[14px] tracking-[0.18em]" aria-label="닫기">
           CLOSE ✕
         </button>
       </div>
@@ -78,7 +78,7 @@ export default function Lightbox({
         )}
       </div>
       {img.caption && (
-        <p className={`px-5 pb-6 text-center text-[13px] ${light ? 'text-ink-soft' : 'text-white/70'}`} onClick={(e) => e.stopPropagation()}>
+        <p className={`px-5 pb-6 text-center text-[14px] ${light ? 'text-ink-soft' : 'text-white/70'}`} onClick={(e) => e.stopPropagation()}>
           {img.caption}
         </p>
       )}

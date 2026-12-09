@@ -27,7 +27,7 @@ export default function Location() {
               </>
             }
           />
-          <p className="lg:col-span-5 lg:col-start-8 text-[15px] md:text-[16px] leading-[1.8] text-ink-soft rv rv-d1">
+          <p className="lg:col-span-5 lg:col-start-8 text-[16px] md:text-[16px] leading-[1.8] text-ink-soft rv rv-d1">
             광주기아챔피언스필드와 광주천 사이, 북구 임동. 광주 시내 어디로든 빠르게 닿는 도심의 중심에서 새 랜드마크가 시작됩니다.
           </p>
         </div>
@@ -36,7 +36,7 @@ export default function Location() {
             <button onClick={() => setLb(0)} className="group relative block w-full bg-white" aria-label="광역 입지도 크게 보기">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/img/map.webp" alt="챔피언스시티 1차 광역 입지도" loading="lazy" className="w-full" />
-              <span className="absolute right-3 top-3 bg-ink/80 px-3 py-1.5 text-[12px] text-white group-hover:bg-vermilion transition-colors">확대 +</span>
+              <span className="absolute right-3 top-3 bg-ink/80 px-3 py-1.5 text-[14px] text-white group-hover:bg-vermilion transition-colors">확대 +</span>
             </button>
             <figcaption className="note mt-3">
               ※ 상기 지역도는 소비자의 이해를 돕기 위한 것으로 실제와 차이가 있을 수 있습니다. ※ 사업지 인근 개발사업은 예정된 계획으로 각 지자체 및 관계기관의 사정에 따라 변경될 수 있으며 당사와 무관합니다.
@@ -50,7 +50,7 @@ export default function Location() {
                   <span className="font-serif text-[22px] text-vermilion tabular-nums">{String(i + 1).padStart(2, '0')}</span>
                   <div>
                     <h3 className="text-[18px] font-bold tracking-[-0.02em]">{t}</h3>
-                    <p className="mt-2 text-[14px] leading-[1.75] text-ink-soft">{d}</p>
+                    <p className="mt-2 text-[15px] leading-[1.75] text-ink-soft">{d}</p>
                   </div>
                 </div>
               </li>

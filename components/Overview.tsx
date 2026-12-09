@@ -47,11 +47,11 @@ export default function Overview() {
               [5354, '대', '주차대수'],
             ].map(([n, u, l]) => (
               <div key={l as string} className="border-t border-ink pt-4">
-                <p className="text-[34px] md:text-[44px] font-bold tracking-[-0.04em] tabular-nums leading-none">
+                <p className="text-[34px] md:text-[44px] font-bold tracking-[-0.025em] tabular-nums leading-none">
                   <CountUp to={n as number} />
-                  <span className="ml-1 text-[15px] font-semibold text-ink-soft">{u}</span>
+                  <span className="ml-1 text-[16px] font-semibold text-ink-soft">{u}</span>
                 </p>
-                <p className="mt-2 text-[13px] text-ink-mute">{l}</p>
+                <p className="mt-2 text-[14px] text-ink-mute">{l}</p>
               </div>
             ))}
           </div>
@@ -62,7 +62,7 @@ export default function Overview() {
           </figure>
         </div>
         <div className="lg:col-span-6 lg:col-start-7 rv rv-d1">
-          <table className="w-full border-t-2 border-ink text-[14px] md:text-[15px]">
+          <table className="w-full border-t-2 border-ink text-[15px] md:text-[16px]">
             <caption className="sr-only">챔피언스시티 1차 사업개요</caption>
             <tbody>
               {ROWS.map(([k, v]) => (
@@ -75,10 +75,10 @@ export default function Overview() {
               ))}
             </tbody>
           </table>
-          <h3 className="mt-14 text-[13px] font-semibold tracking-[0.12em] text-ink-soft">세대 구성 (전용면적 기준)</h3>
-          <table className="mt-4 w-full border-t-2 border-ink text-[14px] md:text-[15px] tabular-nums">
+          <h3 className="mt-14 text-[17px] font-bold text-ink">세대 구성 (전용면적 기준)</h3>
+          <table className="mt-4 w-full border-t-2 border-ink text-[15px] md:text-[16px] tabular-nums">
             <thead>
-              <tr className="border-b border-paper-line text-left text-[12px] text-ink-mute">
+              <tr className="border-b border-paper-line text-left text-[14px] text-ink-mute">
                 <th className="py-3 font-medium">타입</th>
                 <th className="py-3 font-medium text-right">세대수</th>
                 <th className="py-3 font-medium text-right">비율</th>

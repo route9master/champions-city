@@ -59,7 +59,7 @@ export default function MasterPlan() {
               <span className="font-serif text-[18px] text-vermilion tabular-nums">{String.fromCharCode(65 + i)}</span>
               <div>
                 <h3 className="text-[17px] font-bold tracking-[-0.02em]">{t}</h3>
-                <p className="mt-1.5 text-[14px] leading-[1.7] text-ink-soft">{d}</p>
+                <p className="mt-1.5 text-[15px] leading-[1.7] text-ink-soft">{d}</p>
               </div>
             </li>
           ))}
@@ -76,8 +76,8 @@ export default function MasterPlan() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/img/thehyundai.webp" alt="더현대 광주 투시 CG" loading="lazy" className="w-full aspect-[16/9] object-cover" />
           </button>
-          <p className="mt-4 text-[15px] font-bold">더현대 광주 (예정)</p>
-          <p className="mt-1 text-[14px] leading-[1.7] text-ink-soft">대지 약 9,700평, 연면적 약 81,900평 규모로 계획된 복합쇼핑몰입니다.</p>
+          <p className="mt-4 text-[16px] font-bold">더현대 광주 (예정)</p>
+          <p className="mt-1 text-[15px] leading-[1.7] text-ink-soft">대지 약 9,700평, 연면적 약 81,900평 규모로 계획된 복합쇼핑몰입니다.</p>
           <p className="note mt-4">
             ※ 사업지 외 개발사항(더현대 광주, 특급호텔, 업무시설, 초등학교 등)은 예정 사항으로 관계기관 및 개발주체의 사정에 따라 변경·취소될 수 있습니다. ※ 사업지 외 획지와 연결된 입체보행교 등은 계획이 변경되거나 설치되지 않을 수 있습니다.
           </p>
@@ -87,8 +87,7 @@ export default function MasterPlan() {
       <div className="wrap mt-24 md:mt-32">
         <div className="grid gap-8 lg:grid-cols-12">
           <div className="lg:col-span-4 rv">
-            <p className="kicker text-vermilion">Global Collaboration</p>
-            <h3 className="mt-4 text-[24px] md:text-[30px] font-bold leading-[1.3] tracking-[-0.035em]">
+            <h3 className="text-[24px] md:text-[30px] font-bold leading-[1.3] tracking-[-0.02em]">
               가장 완벽한 복합개발을 위한
               <br />
               글로벌 합작
@@ -97,9 +96,9 @@ export default function MasterPlan() {
           <dl className="lg:col-span-8 border-t-2 border-ink">
             {PARTNERS.map(([cat, name, desc]) => (
               <div key={cat} className="grid gap-1 border-b border-paper-line py-5 md:grid-cols-[170px_220px_1fr] md:gap-6 rv">
-                <dt className="font-serif text-[13px] tracking-[0.12em] uppercase text-ink-mute">{cat}</dt>
+                <dt className="font-serif text-[14px] tracking-[0.12em] uppercase text-ink-mute">{cat}</dt>
                 <dd className="text-[16px] font-bold tracking-[-0.02em]">{name}</dd>
-                <dd className="text-[14px] leading-[1.7] text-ink-soft">{desc}</dd>
+                <dd className="text-[15px] leading-[1.7] text-ink-soft">{desc}</dd>
               </div>
             ))}
           </dl>

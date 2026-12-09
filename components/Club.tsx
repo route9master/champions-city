@@ -37,7 +37,7 @@ export default function Club() {
                 </>
               }
             />
-            <p className="lg:col-span-4 lg:col-start-9 text-[15px] leading-[1.8] text-ink-soft rv rv-d1">
+            <p className="lg:col-span-4 lg:col-start-9 text-[16px] leading-[1.8] text-ink-soft rv rv-d1">
               사람과 공간의 관계를 고려한 신경건축학 기반 설계. 운동, 문화, 교육을 아우르는 광주 최대 규모 리조트형 커뮤니티입니다.
             </p>
           </div>
@@ -47,9 +47,8 @@ export default function Club() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={src} alt={`${ko} 이미지컷`} loading="lazy" className="w-full aspect-[9/7] object-cover" />
                 <figcaption className="mt-5">
-                  <p className="font-serif text-[12px] tracking-[0.14em] uppercase text-vermilion">{en}</p>
-                  <p className="mt-2 text-[17px] font-bold tracking-[-0.02em]">{ko}</p>
-                  <p className="mt-2 text-[14px] leading-[1.7] text-ink-soft">{d}</p>
+                  <p className="text-[18px] font-bold tracking-[-0.02em]">{ko}</p>
+                  <p className="mt-2 text-[15px] leading-[1.7] text-ink-soft">{d}</p>
                 </figcaption>
               </figure>
             ))}
@@ -59,9 +58,9 @@ export default function Club() {
               <div key={f} className="bg-white p-7 md:p-10 rv">
                 <div className="flex items-baseline gap-4">
                   <span className="font-serif text-[40px] md:text-[52px] leading-none text-maroon">{f}</span>
-                  <span className="text-[13px] font-semibold tracking-[0.16em] text-ink-mute">{name}</span>
+                  <span className="text-[14px] font-semibold tracking-[0.16em] text-ink-mute">{name}</span>
                 </div>
-                <ul className={`mt-7 grid gap-x-6 gap-y-2.5 text-[14px] text-ink-soft ${list.length > 8 ? 'sm:grid-cols-2' : ''}`}>
+                <ul className={`mt-7 grid gap-x-6 gap-y-2.5 text-[15px] text-ink-soft ${list.length > 8 ? 'sm:grid-cols-2' : ''}`}>
                   {list.map((x) => (
                     <li key={x} className="flex gap-2.5">
                       <span className="mt-[9px] h-px w-3 shrink-0 bg-vermilion" />
@@ -97,7 +96,7 @@ export default function Club() {
                 <img src={src} alt={`${t} 이미지컷`} loading="lazy" className="aspect-square w-full object-cover bg-white" />
                 <div>
                   <h3 className="text-[16px] font-bold tracking-[-0.02em]">{t}</h3>
-                  <p className="mt-1.5 text-[14px] leading-[1.7] text-ink-soft">{d}</p>
+                  <p className="mt-1.5 text-[15px] leading-[1.7] text-ink-soft">{d}</p>
                 </div>
               </li>
             ))}

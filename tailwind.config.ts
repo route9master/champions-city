@@ -16,7 +16,7 @@ const config: Config = {
         paper: { DEFAULT: '#FFFFFF', warm: '#F6F2EC', line: '#E4DDD3' },
       },
       fontFamily: {
-        sans: ['"Pretendard Variable"', 'Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'sans-serif'],
+        sans: ['NanumSquareRound', '"Pretendard Variable"', 'Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'sans-serif'],
         serif: ['"Libre Caslon Display"', '"Cormorant Garamond"', 'Georgia', 'serif'],
       },
       letterSpacing: { tightest: '-0.04em' },

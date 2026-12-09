@@ -49,7 +49,7 @@ export default function Landmark() {
               {LANDMARK.map(([t, d], i) => (
                 <li key={t} className={`rv rv-d${i} border-t border-ink py-5`}>
                   <h3 className="text-[16px] font-bold tracking-[-0.02em]">{t}</h3>
-                  <p className="mt-2 text-[14px] leading-[1.7] text-ink-soft">{d}</p>
+                  <p className="mt-2 text-[15px] leading-[1.7] text-ink-soft">{d}</p>
                 </li>
               ))}
             </ul>
@@ -79,7 +79,7 @@ export default function Landmark() {
                 </>
               }
             />
-            <p className="lg:col-span-4 lg:col-start-9 text-[15px] leading-[1.8] text-white/70 rv rv-d1">
+            <p className="lg:col-span-4 lg:col-start-9 text-[16px] leading-[1.8] text-white/70 rv rv-d1">
               센트럴파크, 포켓가든, 공개공지까지. 문화공원과 이어지는 녹지가 단지 전체를 감쌉니다.
             </p>
           </div>
@@ -89,9 +89,8 @@ export default function Landmark() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={src} alt={`${ko} 투시 CG`} loading="lazy" className="w-full aspect-[4/5] object-cover" />
                 <figcaption className="mt-5">
-                  <p className="font-serif text-[13px] tracking-[0.14em] uppercase text-champagne">{en}</p>
-                  <p className="mt-2 text-[18px] font-bold">{ko}</p>
-                  <p className="mt-2 text-[14px] leading-[1.7] text-white/65">{d}</p>
+                  <p className="text-[19px] font-bold">{ko}</p>
+                  <p className="mt-2 text-[15px] leading-[1.7] text-white/65">{d}</p>
                 </figcaption>
               </figure>
             ))}
@@ -101,13 +100,13 @@ export default function Landmark() {
               <button key={p.src} onClick={() => setLb(i)} className="group relative bg-white rv" aria-label={`${p.alt} 크게 보기`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={p.src} alt={p.alt} loading="lazy" className="w-full aspect-[4/3] object-cover" />
-                <span className="absolute left-0 bottom-0 bg-forest px-4 py-2.5 text-[13px] font-semibold text-white">
+                <span className="absolute left-0 bottom-0 bg-forest px-4 py-2.5 text-[14px] font-semibold text-white">
                   {i === 0 ? '단지 배치도' : '조경 계획도'} <span className="ml-2 text-champagne group-hover:text-white">확대 +</span>
                 </span>
               </button>
             ))}
           </div>
-          <p className="mt-4 text-[11px] leading-[1.6] text-white/50">
+          <p className="mt-4 text-[13px] leading-[1.6] text-white/50">
             ※ 상기 이미지는 소비자의 이해를 돕기 위한 CG 및 이미지컷으로 실제와 다를 수 있으며, 조경·단지 시설 등은 인허가 및 설계 변경에 따라 달라질 수 있습니다.
           </p>
         </div>
@@ -140,9 +139,9 @@ export default function Landmark() {
                 <li key={t} className={`rv rv-d${i} border-t border-paper-line py-5 first:border-ink`}>
                   <h3 className="flex items-center gap-2 text-[16px] font-bold tracking-[-0.02em]">
                     {t}
-                    {tag && <span className="border border-ink/30 px-1.5 py-0.5 text-[11px] font-medium text-ink-soft">{tag}</span>}
+                    {tag && <span className="border border-ink/30 px-1.5 py-0.5 text-[13px] font-medium text-ink-soft">{tag}</span>}
                   </h3>
-                  <p className="mt-2 text-[14px] leading-[1.7] text-ink-soft">{d}</p>
+                  <p className="mt-2 text-[15px] leading-[1.7] text-ink-soft">{d}</p>
                 </li>
               ))}
             </ul>

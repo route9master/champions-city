@@ -21,11 +21,11 @@ const SECTIONS: [string, string[]][] = [
 export default function Privacy() {
   return (
     <main className="mx-auto max-w-[760px] px-5 py-20 md:py-28">
-      <a href="/" className="text-[13px] text-ink-mute underline underline-offset-4">
+      <a href="/" className="text-[14px] text-ink-mute underline underline-offset-4">
         ← 챔피언스시티 1차 분양 안내로 돌아가기
       </a>
       <h1 className="mt-8 text-[28px] md:text-[34px] font-bold tracking-[-0.035em]">개인정보처리방침</h1>
-      <p className="mt-4 text-[14px] leading-[1.8] text-ink-soft">
+      <p className="mt-4 text-[15px] leading-[1.8] text-ink-soft">
         대한미디어그룹(이하 “회사”)은 챔피언스시티 1차 분양 안내 홈페이지를 통해 수집하는 개인정보를 「개인정보 보호법」 등 관련 법령에 따라 안전하게 처리합니다.
       </p>
       <div className="mt-10 border-t-2 border-ink">
@@ -33,14 +33,14 @@ export default function Privacy() {
           <section key={h} className="border-b border-paper-line py-6">
             <h2 className="text-[16px] font-bold">{h}</h2>
             {ps.map((p) => (
-              <p key={p} className="mt-2 text-[14px] leading-[1.8] text-ink-soft">
+              <p key={p} className="mt-2 text-[15px] leading-[1.8] text-ink-soft">
                 {p}
               </p>
             ))}
           </section>
         ))}
       </div>
-      <p className="mt-8 text-[12px] text-ink-mute">시행일: 2026년 12월 9일</p>
+      <p className="mt-8 text-[14px] text-ink-mute">시행일: 2026년 12월 9일</p>
     </main>
   );
 }
