@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { SITE_NAME, TEL, TEL_HREF, smsHref, QUICK_SMS_BODY } from '@/lib/contact';
-import { track } from '@/lib/track';
+import { track, trackLeadConversion } from '@/lib/track';
 import { unitGroups } from '@/data/units';
 
 const isMobile = () => typeof navigator !== 'undefined' && /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
@@ -47,12 +47,15 @@ export default function Interest() {
     const wd = '일월화수목금토'[new Date(Number(yy), Number(mm) - 1, Number(dd)).getDay()];
     const visit = `${yy}.${mm}.${dd}(${wd}) ${vTime || '시간 미정'}`;
     const body = `[${SITE_NAME} 관심고객 등록]\n성함: ${name.trim()}\n연락처: ${phone}\n관심타입: ${type}\n방문희망: ${visit}`;
-    track('form', { type });
     if (!isMobile()) {
+      // PC는 문자 전송 불가 → 등록 실패로 보고 전환 미실행
       setDesktopMsg(true);
       return;
     }
-    window.location.href = smsHref(body);
+    track('form', { type });
+    trackLeadConversion(() => {
+      window.location.href = smsHref(body);
+    });
   };
 
   const field = 'h-14 w-full border border-white/25 bg-transparent px-4 text-[16px] text-white placeholder:text-white/40 focus:border-champagne focus:outline-none';

@@ -11,7 +11,7 @@ declare global {
 const SEND_TO: Record<string, string | undefined> = {
   call: process.env.NEXT_PUBLIC_ADS_CONV_CALL,
   sms: process.env.NEXT_PUBLIC_ADS_CONV_SMS,
-  form: process.env.NEXT_PUBLIC_ADS_CONV_FORM,
+  form: undefined, // 관심고객 등록 전환은 trackLeadConversion에서만 실행
 };
 
 export function track(kind: 'call' | 'sms' | 'form', params: Params = {}) {
@@ -21,4 +21,24 @@ export function track(kind: 'call' | 'sms' | 'form', params: Params = {}) {
   window.gtag('event', `cc_${kind}`, params);
   const sendTo = SEND_TO[kind];
   if (sendTo) window.gtag('event', 'conversion', { send_to: sendTo });
+}
+
+// 관심고객 등록 완료 전환 — 입력 검증을 모두 통과하고 문자 앱으로 등록 내용이 넘어가는 시점에만, 페이지당 1회
+const LEAD_SEND_TO = process.env.NEXT_PUBLIC_ADS_CONV_FORM || 'AW-18387110966/5SPGCLiX78kdELaY1L9E';
+let leadFired = false;
+
+export function trackLeadConversion(next: () => void) {
+  if (typeof window === 'undefined' || leadFired || !window.gtag) {
+    next();
+    return;
+  }
+  leadFired = true;
+  let done = false;
+  const go = () => {
+    if (done) return;
+    done = true;
+    next();
+  };
+  window.gtag('event', 'conversion', { send_to: LEAD_SEND_TO, event_callback: go });
+  setTimeout(go, 600);
 }
