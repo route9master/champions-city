@@ -1,11 +1,11 @@
 import type { Metadata, Viewport } from 'next';
-import Script from 'next/script';
 import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 import '@fontsource/libre-caslon-display/400.css';
 import './globals.css';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://champions-city-ochre.vercel.app';
-const GTAG_ID = process.env.NEXT_PUBLIC_GTAG_ID;
+// Google 태그 (구글애즈 전환추적) — 전체 페이지 head에 1회만 삽입
+const GTAG_ID = process.env.NEXT_PUBLIC_GTAG_ID || 'AW-18387110966';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -36,17 +36,18 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ko">
-      <body>
-        {children}
-        {GTAG_ID ? (
-          <>
-            <Script src={`https://www.googletagmanager.com/gtag/js?id=${GTAG_ID}`} strategy="afterInteractive" />
-            <Script id="gtag-init" strategy="afterInteractive">
-              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GTAG_ID}');`}
-            </Script>
-          </>
-        ) : null}
-      </body>
+      <head>
+        <script async src={`https://www.googletagmanager.com/gtag/js?id=${GTAG_ID}`} />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GTAG_ID}');`,
+          }}
+        />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }

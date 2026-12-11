@@ -16,7 +16,7 @@ npm run dev   # http://localhost:3000
 
 ## 전환추적 (자리만 마련됨)
 Vercel 환경변수에 넣으면 동작합니다. 비워두면 아무 것도 실행되지 않습니다.
-- `NEXT_PUBLIC_GTAG_ID` — 예: AW-XXXXXXXXX (구글 태그)
+- Google 태그 AW-18387110966 이 `app/layout.tsx` head에 전체 페이지 공통으로 설치됨 (`NEXT_PUBLIC_GTAG_ID`로 덮어쓰기 가능)
 - `NEXT_PUBLIC_ADS_CONV_CALL` / `NEXT_PUBLIC_ADS_CONV_SMS` / `NEXT_PUBLIC_ADS_CONV_FORM` — 전환 send_to 값 (AW-XXX/라벨)
 - `NEXT_PUBLIC_SITE_URL` — 커스텀 도메인 연결 시 (기본 https://champions-city-ochre.vercel.app)
   - 도메인이 바뀌면 `public/robots.txt`, `public/sitemap.xml` 주소도 같이 수정
